@@ -1,3 +1,0 @@
-## Judecoin Wiki
-
-- [Home](Home)
